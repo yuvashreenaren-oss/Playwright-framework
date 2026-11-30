@@ -1,0 +1,12 @@
+[
+    {
+        "username": "Admin",
+        "password": "admin123",
+        "validity": "valid"
+    },
+    {
+        "username": "mailto:laura.taylor1234@example.com",
+        "password": "test123",
+        "validity": "invalid"
+    }
+]
